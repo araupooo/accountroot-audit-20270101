@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# ACCOUNTROOT_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/ledger-data/ledger-object-types/accountroot
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: balance_field, sequence_field, owner_count, flags_field, previous_txn, domain_field
